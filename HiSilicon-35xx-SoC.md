@@ -1,0 +1,1 @@
+*[coming soon, info on how the SoC works internally]*
