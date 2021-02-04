@@ -50,7 +50,8 @@ Hi3518E V300 is a new-generation SoC designed for consumer cameras. It introduce
 - Gamma correction, DCI, and color management and enhancement
 - Adaptive region de-fog
 - Multi-level NR (BayerNR and 3DNR) and sharpening enhancement
-- Local tone mapping Sensor built-in WDR
+- Local tone mapping
+- Sensor built-in WDR
 - 2F-WDR frame-based mode
 - DIS
 - Intelligent ISP tuning and ISP tuning tools for the PC
@@ -115,9 +116,28 @@ Hi3518E V300 is a new-generation SoC designed for consumer cameras. It introduce
 - Operating voltages −0.9 V core voltage −3.3 V I/O voltage (±10%) −1.8 V SDRAM interface voltage
 - Packaging −9 mm x 9 mm, 88 pins, 0.35 mm ball pitch, QFN package
 
-## More info coming soon...
+## More info
 
-**MPP**
+### MPP
+
+*Media Processing Platform*
+This the part of the SoC that is responsible for handling the audio and video data.
+
+It consist out of several components:
+| Abbreviation | Name |
+|--------------|------|
+| vi           | Video Input |
+| ai           | Audio Input |
+| vo           | Video Output |
+| ao           | Audio Output |
+| vpss         | Video Processing SubSystem |
+| venc         | Video Encoder |
+| vdec         | Video Decoder |
+| isp          | Image Signal Processor |
+
+These components need to be configured and bound together in order to establish a video or image.
+
+*[Illustrate how components are "bound" together]*
 
 **Full Datasheet**
 
