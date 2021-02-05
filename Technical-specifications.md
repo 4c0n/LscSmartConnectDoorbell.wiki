@@ -4,9 +4,9 @@
 | Camera sensor          | GalaxyCore gc2053       |
 | Operating System       | *Tuya IoTOS?* / LiteOS  |
 | Bootloader             | Tuya / *uBoot?*         |
-| Memory                 | SPI NOR Flash           |
+| Internal Memory                 | 512MB DDR2           |
 | WiFi                   | Realtek 8188fu          |
-| External memory        | MicroSD                 |
+| External memory        | MicroSD / SPI NOR Flash                |
 
 | Power                                                                                                               |
 |:--------------------------------------------------------------------------------------------------------------------|
