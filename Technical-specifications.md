@@ -27,3 +27,12 @@
 | WiFi         |                   |
 | *433MHz??*   |                   |
 | Reset button |                   |
+
+**Features:**
+
+- 1080p30 Full HD resolution video
+- JPEG snapshots
+- Motion detection
+- Two way audio
+- WiFi (2.4GHz)
+- *Ability to sound chimes using 433MHz??*
