@@ -15,7 +15,7 @@ It is one of the main purposes of their devices to connect to the internet, I su
 
 If you're interested in their operation or the services they provide, please check out their website.
 
-**LSC Smart Connect**
+## LSC Smart Connect
 
 LSC Smart Connect is just a brand. They have little to do with the actual product development.
 Actually it's better to use the app from Tuya in certain cases as they offer a wider range of products. The LSC Smart Home app only works with LSC Smart Connect rebranded devices, while the Tuya app will let you control the entire catalog of devices.
