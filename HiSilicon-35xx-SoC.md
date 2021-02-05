@@ -133,7 +133,7 @@ It consist out of several components:
 | vo           | Video Output               |
 | ao           | Audio Output               |
 | vpss         | Video Processing SubSystem |
-| vda          |                            |
+| vda          | Video Detection Analysis   |
 | venc         | Video Encoder              |
 | vdec         | Video Decoder              |
 | aenc         | Audio Encoder              |
