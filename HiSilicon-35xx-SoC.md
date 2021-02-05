@@ -116,6 +116,10 @@ Hi3518E V300 is a new-generation SoC designed for consumer cameras. It introduce
 - Operating voltages −0.9 V core voltage −3.3 V I/O voltage (±10%) −1.8 V SDRAM interface voltage
 - Packaging −9 mm x 9 mm, 88 pins, 0.35 mm ball pitch, QFN package
 
+
+![functional-block-diagram](https://raw.githubusercontent.com/4c0n/LscSmartConnectDoorbell/main/images/3518E-functional-block-diagram.png)
+
+
 ## More info
 
 ### MPP
@@ -145,6 +149,8 @@ These components need to be configured and bound together in order to establish 
 
 ![mpp-block-diagram](https://github.com/4c0n/LscSmartConnectDoorbell/blob/main/images/3518E-mpp-block-diagram.jpg)
 
+It is possible to connect `vi` directly to `venc`, in that case `vi` would be in offline mode and write its data to the DDR2 RAM first.
+When `vi` is connected to `vpss`, `vi` is in online mode and streams its data directly to `vpss` without writing it to the DDR2 RAM.
 
 **Full Datasheet**
 
