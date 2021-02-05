@@ -157,6 +157,54 @@ It supports: ITU-R BT656/601/1120 interface or Digital Camera interface, MIPI Rx
 It is possible to connect `vi` directly to `venc`, in that case `vi` would be in offline mode and write its data to the DDR2 RAM first.
 When `vi` is connected to `vpss`, `vi` is in online mode and streams its data directly to `vpss` without writing it to the DDR2 RAM.
 
+**Connections:**
+
+| Component | in/out |
+|-----------|--------|
+| vo        | out    |
+| vpss      | out    |
+| venc      | out    |
+
+#### VPSS
+
+VPSS (Video Process Sub-System) supports unified pre-processing of an input image, such as denoising, de-interlacing, etc., and then zooms and sharpens each channel separately, and finally output many different resolutions image.
+
+The specific image processing functions supported by the VPSS unit include FRC (Frame Rate Control), Crop, NR (Noise Reduce), LDC (Lens Distortion Correction), Rotate, Cover/Overlay, Scale, Mirror/Flip, Fish Eye, etc.
+
+**Connections:**
+
+| Component | in/out |
+|-----------|--------|
+| vi        | in     |
+| vdec      | in     |
+| vo        | out    |
+| venc      | out    |
+
+#### VENC
+
+This module supports multiple real-time encoding, and each encoding is independent, the encoding protocol and encoding profile can be different. This module supports video encoding, and at the same time, it dispatches the Region module to superimpose and block the encoded image content.
+
+The following encodings are supported:
+
+| Codec |
+|-------|
+| H264  |
+| H265  |
+| JPEG  |
+| MJPEG |
+
+#### VDA
+
+The Video Detection Analysis component gets its data from `vpss` and can perform a variety of analyses on it:
+
+| Analysis                           | Abbreviation |
+|------------------------------------|--------------|
+| Motion Detection                   | Md           |
+| Occlusion Detection                | Od           |
+| Canny Edge Detection               | Canny        |
+| Gaussian Mixture Model             | Gmm2         |
+| Sobel Edge Detection               | Sobel        |
+| *?? Lucas-Kanade Corner Detection* | St_Lk        |
 
 **Full Datasheet**
 
@@ -166,3 +214,6 @@ Best place to download the SDK other than from Huawei:
 https://dl.openipc.org/SDK/HiSilicon/Hi3516Ev200_16Ev300_18Ev300
 
 You will have to become a backer of the OpenIPC project to get access, however they also have to go through a lot of trouble to be able to offer the amount of SDK downloads that they do.
+
+It contains the base needed to produce a firmware and a toolchain for cross compiling binaries to run on the device.
+It also includes many useful examples, which provide a lot of information on how to setup, configure and use the MPP components.
