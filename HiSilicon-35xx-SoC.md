@@ -121,23 +121,30 @@ Hi3518E V300 is a new-generation SoC designed for consumer cameras. It introduce
 ### MPP
 
 *Media Processing Platform*
+
 This the part of the SoC that is responsible for handling the audio and video data.
 
 It consist out of several components:
-| Abbreviation | Name |
-|--------------|------|
-| vi           | Video Input |
-| ai           | Audio Input |
-| vo           | Video Output |
-| ao           | Audio Output |
+
+| Abbreviation | Name                       |
+|--------------|----------------------------|
+| vi           | Video Input                |
+| ai           | Audio Input                |
+| vo           | Video Output               |
+| ao           | Audio Output               |
 | vpss         | Video Processing SubSystem |
-| venc         | Video Encoder |
-| vdec         | Video Decoder |
-| isp          | Image Signal Processor |
+| vda          |                            |
+| venc         | Video Encoder              |
+| vdec         | Video Decoder              |
+| aenc         | Audio Encoder              |
+| adec         | Audio Decoder              |
+
 
 These components need to be configured and bound together in order to establish a video or image.
 
-*[Illustrate how components are "bound" together]*
+
+![mpp-block-diagram](https://github.com/4c0n/LscSmartConnectDoorbell/blob/main/images/3518E-mpp-block-diagram.jpg)
+
 
 **Full Datasheet**
 
