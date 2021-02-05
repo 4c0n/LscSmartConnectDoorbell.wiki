@@ -149,8 +149,14 @@ These components need to be configured and bound together in order to establish 
 
 ![mpp-block-diagram](https://github.com/4c0n/LscSmartConnectDoorbell/blob/main/images/3518E-mpp-block-diagram.jpg)
 
+#### VI
+
+The video input device, also referred to as Dev0, receives its input from an ADC (analog digital converter) or from a sensor.
+It supports: ITU-R BT656/601/1120 interface or Digital Camera interface, MIPI Rx (including MIPI interface, LVDS interface and HISPI interface).
+
 It is possible to connect `vi` directly to `venc`, in that case `vi` would be in offline mode and write its data to the DDR2 RAM first.
 When `vi` is connected to `vpss`, `vi` is in online mode and streams its data directly to `vpss` without writing it to the DDR2 RAM.
+
 
 **Full Datasheet**
 
