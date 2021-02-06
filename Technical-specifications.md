@@ -22,7 +22,7 @@
 | Button       | GPIO              |
 | Microphone   |                   |
 | Speaker      |                   |
-| Camera       | *Mipi using I2C*? |
+| Camera       | MIPI over I2C     |
 | MicroSD      |                   |
 | WiFi         |                   |
 | 433MHz       |                   |
