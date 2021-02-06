@@ -6,7 +6,7 @@
 | Bootloader             | Tuya / *uBoot?*         |
 | Internal Memory        | 512MB DDR2              |
 | WiFi                   | Realtek 8188fu          |
-| External memory        | MicroSD / SPI NOR Flash |
+| External memory        | MicroSD / XMC QH64AHIG, 64Mbit SPI Serial Flash |
 
 **Power**
 
