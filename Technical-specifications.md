@@ -25,7 +25,7 @@
 | Camera       | *Mipi using I2C*? |
 | MicroSD      |                   |
 | WiFi         |                   |
-| *433MHz??*   |                   |
+| 433MHz       |                   |
 | Reset button |                   |
 
 **Features:**
@@ -35,4 +35,4 @@
 - Motion detection
 - Two way audio
 - WiFi (2.4GHz)
-- *Ability to sound chimes using 433MHz??*
+- Ability to sound chimes using 433MHz
